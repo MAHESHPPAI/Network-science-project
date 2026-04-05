@@ -1,0 +1,209 @@
+U.S. Flight Network Analysis Summary
+==================================================
+
+1. DATASET INFORMATION
+------------------------------
+Airports dataset shape: (7698, 14)
+Routes dataset shape: (67663, 9)
+Number of U.S. airports with valid IATA: 1251
+Number of U.S. domestic routes: 10518
+
+2. GRAPH CONSTRUCTION
+------------------------------
+Full graph nodes: 1251
+Full graph edges: 2787
+Largest Connected Component (LCC) nodes: 541
+Largest Connected Component (LCC) edges: 2780
+
+3. BASIC NETWORK METRICS
+------------------------------
+Full Graph Density: 0.003565
+Full Graph Average Clustering Coefficient: 0.215661
+LCC Density: 0.019032
+LCC Average Clustering Coefficient: 0.494379
+Average Shortest Path Length (LCC): 3.200048
+Diameter (LCC): 7
+
+4. DEGREE STATISTICS
+------------------------------
+Average Degree (LCC): 10.277264
+Maximum Degree (LCC): 153
+Estimated Power-Law Gamma: 1.771573
+
+5. CENTRALITY ANALYSIS
+------------------------------
+Top 10 Degree Centrality:
+Airport    Score
+    ATL 0.283333
+    DEN 0.275926
+    ORD 0.275926
+    DFW 0.255556
+    MSP 0.216667
+    DTW 0.211111
+    LAS 0.209259
+    CLT 0.203704
+    IAH 0.187037
+    PHL 0.162963
+
+Top 10 Betweenness Centrality:
+Airport    Score
+    ANC 0.329160
+    DEN 0.156427
+    ORD 0.129131
+    SEA 0.124783
+    ATL 0.090881
+    MSP 0.085172
+    DFW 0.082104
+    BET 0.079630
+    FAI 0.070204
+    LAS 0.063622
+
+Top 10 Closeness Centrality:
+Airport    Score
+    DEN 0.510397
+    ORD 0.507996
+    LAS 0.493151
+    MSP 0.493151
+    SEA 0.484740
+    LAX 0.477454
+    PHX 0.473684
+    SLC 0.472855
+    ATL 0.468343
+    DFW 0.460751
+
+Top 10 Eigenvector Centrality:
+Airport    Score
+    ATL 0.196235
+    ORD 0.192766
+    DEN 0.181926
+    DFW 0.181897
+    DTW 0.174557
+    MSP 0.171940
+    CLT 0.171430
+    LAS 0.170004
+    IAH 0.161489
+    PHL 0.156196
+
+6. COMMUNITY DETECTION
+------------------------------
+Number of Louvain communities detected: 7
+Louvain Community Sizes:
+1    154
+4    131
+3    125
+6     98
+2     25
+0      5
+5      3
+
+Number of Label Propagation communities detected: 43
+Label Propagation Community Sizes:
+380
+ 13
+ 13
+  8
+  7
+  7
+  6
+  6
+  6
+  6
+  5
+  4
+  4
+  4
+  4
+  4
+  4
+  4
+  3
+  3
+  3
+  3
+  3
+  3
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+  2
+
+7. NULL MODEL COMPARISON
+------------------------------
+Real Network:
+  Nodes: 541
+  Edges: 2780
+  Clustering: 0.494379
+  Avg Path Length: 3.200048
+
+ER Random Network:
+  Nodes: 541
+  Edges: 2717
+  Clustering: 0.017670
+  Avg Path Length: 2.969364
+
+BA Scale-Free Network:
+  Nodes: 541
+  Edges: 2680
+  Clustering: 0.074934
+  Avg Path Length: 2.756261
+
+8. ROBUSTNESS ANALYSIS
+------------------------------
+Relative Largest Connected Component (LCC) size after node removal:
+
+ Nodes Removed  Degree Attack  Betweenness Attack  Closeness Attack  Random Attack
+             0       1.000000            1.000000          1.000000       1.000000
+             1       0.977819            0.837338          0.964880       0.992606
+             2       0.942699            0.802218          0.948244       0.990758
+             3       0.926063            0.785582          0.920518       0.985213
+             4       0.896488            0.698706          0.916821       0.983364
+             5       0.868762            0.676525          0.909427       0.981516
+             6       0.846580            0.648799          0.894640       0.979667
+             7       0.842884            0.619224          0.879852       0.977819
+             8       0.828096            0.619224          0.852126       0.972274
+             9       0.796673            0.619224          0.829945       0.970425
+            10       0.787431            0.615527          0.796673       0.968577
+            11       0.770795            0.587800          0.792976       0.966728
+            12       0.761553            0.571165          0.770795       0.961183
+            13       0.735675            0.556377          0.756007       0.959335
+            14       0.715342            0.541590          0.722736       0.957486
+            15       0.696858            0.541590          0.480591       0.955638
+            16       0.687616            0.541590          0.471349       0.953789
+            17       0.683919            0.528651          0.462107       0.951941
+            18       0.680222            0.506470          0.458410       0.950092
+            19       0.667283            0.489834          0.438078       0.948244
+            20       0.652495            0.489834          0.434381       0.946396
+
+9. CASCADE FAILURE SIMULATION
+------------------------------
+Relative Largest Connected Component size after cascade failure:
+
+ Tolerance Alpha  Relative LCC Size
+            0.05           0.000000
+            0.10           0.000000
+            0.15           0.000000
+            0.20           0.049908
+            0.25           0.057301
+            0.30           0.815157
+            0.35           0.865065
+            0.40           0.872458
+            0.45           0.872458
+            0.50           0.924214
+
+==================================================
+Project analysis completed successfully.

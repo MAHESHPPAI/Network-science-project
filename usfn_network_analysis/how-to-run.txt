@@ -1,0 +1,154 @@
+USFN NETWORK ANALYSIS - HOW TO RUN
+==================================
+
+Project Files
+-------------
+This project contains:
+- usfn_analysis.py          -> Python script version
+- usfn_analysis.ipynb       -> Jupyter/Colab notebook version
+- requirements.txt          -> Required Python libraries
+- research_paper.pdf        -> Reference paper
+- data/                     -> Dataset files
+- outputs/                  -> Generated graphs and result files (from .py version)
+
+------------------------------------------------------------
+1. REQUIREMENTS
+------------------------------------------------------------
+
+Before running locally, install:
+
+- Python 3.10 or above
+- VS Code (recommended)
+- Python extension in VS Code
+
+------------------------------------------------------------
+2. INSTALL REQUIRED LIBRARIES
+------------------------------------------------------------
+
+Open terminal inside the project folder and run:
+
+pip install -r requirements.txt
+
+------------------------------------------------------------
+3. DATASET LOCATION
+------------------------------------------------------------
+
+Make sure these files are inside the data/ folder:
+
+data/airports.csv
+data/routes.csv
+
+Other files may also be present:
+- airlines.csv
+- planes.csv
+- countries.csv
+
+Only airports.csv and routes.csv are required for this project.
+
+------------------------------------------------------------
+4. RUNNING THE PYTHON SCRIPT (.py)
+------------------------------------------------------------
+
+Open terminal in the project folder and run:
+
+python usfn_analysis.py
+
+This will:
+- load the dataset
+- build the U.S. flight network
+- compute network metrics
+- generate centrality rankings
+- detect communities
+- compare with ER and BA models
+- perform robustness analysis
+- save output figures and result tables inside the outputs/ folder
+
+------------------------------------------------------------
+5. RUNNING THE NOTEBOOK (.ipynb) LOCALLY
+------------------------------------------------------------
+
+If Jupyter is installed, run:
+
+jupyter notebook
+
+Then open:
+usfn_analysis.ipynb
+
+Run the cells in order.
+
+------------------------------------------------------------
+6. RUNNING THE NOTEBOOK USING GOOGLE COLAB (EASIEST METHOD)
+------------------------------------------------------------
+
+Recommended if Python is not installed locally.
+
+Steps:
+1. Open Google Colab
+2. Upload usfn_analysis.ipynb
+3. Run the install cell:
+   !pip uninstall -y community
+   !pip install python-louvain
+
+4. Run the upload cell:
+   from google.colab import files
+   uploaded = files.upload()
+
+5. Upload these files:
+   - airports.csv
+   - routes.csv
+
+6. Run the main analysis cell
+
+This will display:
+- all graphs
+- all result tables
+- all printed outputs
+directly inside the notebook.
+
+------------------------------------------------------------
+7. EXPECTED OUTPUTS
+------------------------------------------------------------
+
+The analysis produces:
+
+- Graph statistics
+- Degree distribution plots
+- Centrality rankings
+- Community detection results
+- Null model comparison
+- Robustness analysis plots
+
+Local .py version also saves:
+- PNG graphs
+- CSV result tables
+inside the outputs/ folder.
+
+------------------------------------------------------------
+8. IMPORTANT NOTES
+------------------------------------------------------------
+
+- The notebook (.ipynb) is intended for final submission.
+- The .py file is provided for backup and local execution.
+- Do NOT rename the dataset files.
+- Do NOT move airports.csv or routes.csv outside the data/ folder for local execution.
+
+------------------------------------------------------------
+9. PROJECT SUMMARY
+------------------------------------------------------------
+
+This project analyzes the U.S. Flight Network using concepts from
+Network Science, including:
+
+- Degree distribution
+- Clustering coefficient
+- Shortest path length
+- Centrality measures
+- Community detection
+- Network resilience / robustness
+
+The extension compares random node failures with targeted attacks
+to study network resilience.
+
+============================================================
+END
+============================================================
